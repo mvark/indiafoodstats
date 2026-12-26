@@ -1,0 +1,422 @@
+field_name,clear_name,explanation
+code,Food code,Unique IFCT identifier: a letter for the food group plus a number (e.g. A015).
+name,Food name,"English name of the food, often with variety or form (raw, milled, etc.)."
+scie,Scientific name,Botanical or zoological (binomial) name.
+lang,Local names,"Names in Indian languages, each prefixed by a language abbreviation (e.g. H. = Hindi, Tel. = Telugu)."
+grup,Food group,"IFCT food category, such as cereals and millets or grain legumes."
+regn,Number of regions,Number of sampling regions that contributed to the values. 1: 'North'/2: 'East'/3: 'South'/4: 'West'/5: 'Central'/6: 'Pooled/Multi-region'/10: 'Other'
+tags,Diet tags,"Dietary labels such as vegetarian, eggetarian or nonveg."
+enerc,Energy,Metabolisable energy of the edible portion. Stored in kJ per 100 g (kcal = kJ / 4.184).
+enerc_e,Energy - standard deviation,Variability (±) of enerc across samples; same stored unit as enerc.
+water,Moisture,Water content. Stored in g per 100 g.
+water_e,Moisture - standard deviation,Variability (±) of water across samples; same stored unit as water.
+ash,Total ash,"Inorganic residue after incineration; an indicator of total mineral content. Stored in g per 100 g; multiply by 1,000 for mg."
+ash_e,Total ash - standard deviation,Variability (±) of ash across samples; same stored unit as ash.
+vit,Total vitamins,"Summary field: vita + vitb + vitc + vitd + vite + vitk. Stored in g per 100 g; multiply by 1,000 for mg."
+vit_e,Total vitamins - standard deviation,Variability (±) of vit across samples; same stored unit as vit.
+fatce,Total fat,Total fat (lipid) content. Stored in g per 100 g.
+fatce_e,Total fat - standard deviation,Variability (±) of fatce across samples; same stored unit as fatce.
+cholc,Cholesterol,"The main sterol of animal foods. Stored in g per 100 g; multiply by 1,000 for mg."
+cholc_e,Cholesterol - standard deviation,Variability (±) of cholc across samples; same stored unit as cholc.
+fibtg,Total dietary fibre,fibins + fibsol. Stored in g per 100 g.
+fibtg_e,Total dietary fibre - standard deviation,Variability (±) of fibtg across samples; same stored unit as fibtg.
+choavldf,Available carbohydrate (by difference),Carbohydrate estimated by subtracting the other proximate components and dietary fibre from 100 g. Stored in g per 100 g.
+choavldf_e,Available carbohydrate (by difference) - standard deviation,Variability (±) of choavldf across samples; same stored unit as choavldf.
+protcnt,Protein,Total protein content. Stored in g per 100 g.
+protcnt_e,Protein - standard deviation,Variability (±) of protcnt across samples; same stored unit as protcnt.
+amiac,Total amino acids,amiace + amiacce + amiacne. Stored in g per 100 g.
+amiac_e,Total amino acids - standard deviation,Variability (±) of amiac across samples; same stored unit as amiac.
+cartoid,Total carotenoids,"Total carotenoid pigments as reported; not necessarily the sum of the individual carotenoid fields. Stored in g per 100 g; multiply by 1,000 for mg."
+cartoid_e,Total carotenoids - standard deviation,Variability (±) of cartoid across samples; same stored unit as cartoid.
+polyph,Total polyphenols,"Summary of phenolic compounds (phenolic acids, flavonoids and related). Stored in g per 100 g; multiply by 1,000 for mg."
+polyph_e,Total polyphenols - standard deviation,Variability (±) of polyph across samples; same stored unit as polyph.
+phystr,Total phytosterols,"Plant sterols: camt + stgstr + stostrb. Stored in g per 100 g; multiply by 1,000 for mg."
+phystr_e,Total phytosterols - standard deviation,Variability (±) of phystr across samples; same stored unit as phystr.
+tocph,Total tocopherols,"tocpha + tocphb + tocphg + tocphd (forms of vitamin E). Stored in g per 100 g; multiply by 1,000,000 for µg."
+tocph_e,Total tocopherols - standard deviation,Variability (±) of tocph across samples; same stored unit as tocph.
+toctr,Total tocotrienols,"toctra + toctrb + toctrg + toctrd (forms of vitamin E). Stored in g per 100 g; multiply by 1,000,000 for µg."
+toctr_e,Total tocotrienols - standard deviation,Variability (±) of toctr across samples; same stored unit as toctr.
+orgac,Total organic acids,"oxalt plus the seven organic acid fields (caconac to tarac). Stored in g per 100 g; multiply by 1,000 for mg."
+orgac_e,Total organic acids - standard deviation,Variability (±) of orgac across samples; same stored unit as orgac.
+phytac,Phytate (phytic acid),"Phosphorus storage compound that reduces mineral absorption. Stored in g per 100 g; multiply by 1,000 for mg."
+phytac_e,Phytate (phytic acid) - standard deviation,Variability (±) of phytac across samples; same stored unit as phytac.
+sapon,Saponins,"Bitter, foaming plant glycosides. Stored in g per 100 g."
+sapon_e,Saponins - standard deviation,Variability (±) of sapon across samples; same stored unit as sapon.
+mnrleq,Major essential minerals,"Sum of Ca, Mg, P, K and Na. Stored in g per 100 g; multiply by 1,000 for mg."
+mnrleq_e,Major essential minerals - standard deviation,Variability (±) of mnrleq across samples; same stored unit as mnrleq.
+mnrlet,Essential trace minerals,"Summary of essential trace elements such as Cr, Co, Cu, Fe, Mn, Mo, Se and Zn. Stored in g per 100 g; multiply by 1,000 for mg."
+mnrlet_e,Essential trace minerals - standard deviation,Variability (±) of mnrlet across samples; same stored unit as mnrlet.
+mnrlpet,Possibly essential trace minerals,"Summary field; in this dataset it equals lithium (li). Stored in g per 100 g; multiply by 1,000,000 for µg."
+mnrlpet_e,Possibly essential trace minerals - standard deviation,Variability (±) of mnrlpet across samples; same stored unit as mnrlpet.
+mnrlnet,Non-essential trace minerals,"Summary field; in this dataset it usually equals al + cd + pb. Stored in g per 100 g; multiply by 1,000,000 for µg."
+mnrlnet_e,Non-essential trace minerals - standard deviation,Variability (±) of mnrlnet across samples; same stored unit as mnrlnet.
+mnrltx,Toxic minerals,"Summary field; in this dataset it equals mercury (hg) only, so check al, as, cd and pb separately. Stored in g per 100 g; multiply by 1,000,000,000 for ng."
+mnrltx_e,Toxic minerals - standard deviation,Variability (±) of mnrltx across samples; same stored unit as mnrltx.
+vita,Total vitamin A compounds,"retol + cartbeq as a plain sum; this is not retinol activity equivalents (RAE). Stored in g per 100 g; multiply by 1,000,000 for µg."
+vita_e,Total vitamin A compounds - standard deviation,Variability (±) of vita across samples; same stored unit as vita.
+vitb,Total B vitamins,"thia + ribf + nia + pantac + vitb6c + biot + folsum. Stored in g per 100 g; multiply by 1,000 for mg."
+vitb_e,Total B vitamins - standard deviation,Variability (±) of vitb across samples; same stored unit as vitb.
+vitc,Vitamin C (total ascorbic acids),"Water-soluble antioxidant vitamin. Stored in g per 100 g; multiply by 1,000 for mg."
+vitc_e,Vitamin C (total ascorbic acids) - standard deviation,Variability (±) of vitc across samples; same stored unit as vitc.
+vitd,Total vitamin D,"ergcal + chocal + doh25. Stored in g per 100 g; multiply by 1,000,000 for µg."
+vitd_e,Total vitamin D - standard deviation,Variability (±) of vitd across samples; same stored unit as vitd.
+vite,Vitamin E (alpha-tocopherol equivalents),"Combined vitamin E activity of tocopherols and tocotrienols, expressed as α-tocopherol. Stored in g per 100 g; multiply by 1,000,000 for µg."
+vite_e,Vitamin E (alpha-tocopherol equivalents) - standard deviation,Variability (±) of vite across samples; same stored unit as vite.
+vitk,Total vitamin K,"vitk1 + vitk2. Stored in g per 100 g; multiply by 1,000,000 for µg."
+vitk_e,Total vitamin K - standard deviation,Variability (±) of vitk across samples; same stored unit as vitk.
+fasat,Total saturated fatty acids,Fatty acids with no double bonds. Stored in g per 100 g.
+fasat_e,Total saturated fatty acids - standard deviation,Variability (±) of fasat across samples; same stored unit as fasat.
+fauns,Total unsaturated fatty acids,fams + fapu. Stored in g per 100 g.
+fauns_e,Total unsaturated fatty acids - standard deviation,Variability (±) of fauns across samples; same stored unit as fauns.
+faess,Essential fatty acids,f18d2cn6 + f18d3n3 + f20d4n6 + f20d5n3 + f22d6n3. Stored in g per 100 g.
+faess_e,Essential fatty acids - standard deviation,Variability (±) of faess across samples; same stored unit as faess.
+facis,Total cis fatty acids,Unsaturated fatty acids in the cis form. Stored in g per 100 g.
+facis_e,Total cis fatty acids - standard deviation,Variability (±) of facis across samples; same stored unit as facis.
+fatrn,Total trans fatty acids,Unsaturated fatty acids in the trans form. Stored in g per 100 g.
+fatrn_e,Total trans fatty acids - standard deviation,Variability (±) of fatrn across samples; same stored unit as fatrn.
+fams,Total monounsaturated fatty acids (MUFA),Fatty acids with one double bond. Stored in g per 100 g.
+fams_e,Total monounsaturated fatty acids (MUFA) - standard deviation,Variability (±) of fams across samples; same stored unit as fams.
+fapu,Total polyunsaturated fatty acids (PUFA),Fatty acids with two or more double bonds. Stored in g per 100 g.
+fapu_e,Total polyunsaturated fatty acids (PUFA) - standard deviation,Variability (±) of fapu across samples; same stored unit as fapu.
+facn3,Total omega-3 fatty acids,"Cis n-3 polyunsaturated fatty acids. Stored in g per 100 g; multiply by 1,000 for mg."
+facn3_e,Total omega-3 fatty acids - standard deviation,Variability (±) of facn3 across samples; same stored unit as facn3.
+facn6,Total omega-6 fatty acids,Cis n-6 polyunsaturated fatty acids. Stored in g per 100 g.
+facn6_e,Total omega-6 fatty acids - standard deviation,Variability (±) of facn6 across samples; same stored unit as facn6.
+facn9,Total omega-9 fatty acids,Cis n-9 fatty acids. Stored in g per 100 g.
+facn9_e,Total omega-9 fatty acids - standard deviation,Variability (±) of facn9 across samples; same stored unit as facn9.
+facn5,Total omega-5 fatty acids,"Cis n-5 fatty acids. Stored in g per 100 g; multiply by 1,000 for mg."
+facn5_e,Total omega-5 fatty acids - standard deviation,Variability (±) of facn5 across samples; same stored unit as facn5.
+facn7,Total omega-7 fatty acids,"Cis n-7 fatty acids. Stored in g per 100 g; multiply by 1,000 for mg."
+facn7_e,Total omega-7 fatty acids - standard deviation,Variability (±) of facn7 across samples; same stored unit as facn7.
+fibins,Insoluble dietary fibre,Fibre that does not dissolve in water; adds stool bulk. Stored in g per 100 g.
+fibins_e,Insoluble dietary fibre - standard deviation,Variability (±) of fibins across samples; same stored unit as fibins.
+fibsol,Soluble dietary fibre,Fibre that dissolves or forms gels in water. Stored in g per 100 g.
+fibsol_e,Soluble dietary fibre - standard deviation,Variability (±) of fibsol across samples; same stored unit as fibsol.
+cho,Total available carbohydrate (by analysis),"starch + fsugar, measured directly; differs from choavldf. Stored in g per 100 g."
+cho_e,Total available carbohydrate (by analysis) - standard deviation,Variability (±) of cho across samples; same stored unit as cho.
+starch,Starch,Digestible plant storage polysaccharide. Stored in g per 100 g.
+starch_e,Starch - standard deviation,Variability (±) of starch across samples; same stored unit as starch.
+olsac,Oligosaccharides,"rafs + stas + vers + ajgs. Stored in g per 100 g; multiply by 1,000 for mg."
+olsac_e,Oligosaccharides - standard deviation,Variability (±) of olsac across samples; same stored unit as olsac.
+fsugar,Total free sugars,frus + glus + sucs + mals + lactose. Stored in g per 100 g.
+fsugar_e,Total free sugars - standard deviation,Variability (±) of fsugar across samples; same stored unit as fsugar.
+amiace,Essential amino acids,his + ile + leu + lys + met + phe + thr + trp + val. Stored in g per 100 g.
+amiace_e,Essential amino acids - standard deviation,Variability (±) of amiace across samples; same stored unit as amiace.
+amiacce,Conditionally essential amino acids,arg + cys + gly + pro + tyr. Stored in g per 100 g.
+amiacce_e,Conditionally essential amino acids - standard deviation,Variability (±) of amiacce across samples; same stored unit as amiacce.
+amiacne,Non-essential amino acids,ala + asp + glu + ser. Stored in g per 100 g.
+amiacne_e,Non-essential amino acids - standard deviation,Variability (±) of amiacne across samples; same stored unit as amiacne.
+retol,Retinol (preformed vitamin A),"Fat-soluble; found in animal foods. Stored in g per 100 g; multiply by 1,000,000 for µg."
+retol_e,Retinol (preformed vitamin A) - standard deviation,Variability (±) of retol across samples; same stored unit as retol.
+thia,Thiamine (vitamin B1),"Needed for carbohydrate metabolism. Stored in g per 100 g; multiply by 1,000,000 for µg."
+thia_e,Thiamine (vitamin B1) - standard deviation,Variability (±) of thia across samples; same stored unit as thia.
+ribf,Riboflavin (vitamin B2),"Component of the coenzymes FAD and FMN. Stored in g per 100 g; multiply by 1,000,000 for µg."
+ribf_e,Riboflavin (vitamin B2) - standard deviation,Variability (±) of ribf across samples; same stored unit as ribf.
+nia,Niacin (vitamin B3),"Component of the coenzymes NAD and NADP. Stored in g per 100 g; multiply by 1,000 for mg."
+nia_e,Niacin (vitamin B3) - standard deviation,Variability (±) of nia across samples; same stored unit as nia.
+pantac,Pantothenic acid (vitamin B5),"Component of coenzyme A. Stored in g per 100 g; multiply by 1,000,000 for µg."
+pantac_e,Pantothenic acid (vitamin B5) - standard deviation,Variability (±) of pantac across samples; same stored unit as pantac.
+vitb6c,Total vitamin B6,"All B6 vitamers; cofactor in amino acid metabolism. Stored in g per 100 g; multiply by 1,000 for mg."
+vitb6c_e,Total vitamin B6 - standard deviation,Variability (±) of vitb6c across samples; same stored unit as vitb6c.
+biot,Biotin (vitamin B7),"Cofactor for carboxylase enzymes. Stored in g per 100 g; multiply by 1,000,000 for µg."
+biot_e,Biotin (vitamin B7) - standard deviation,Variability (±) of biot across samples; same stored unit as biot.
+folsum,Total folates (vitamin B9),"Needed for DNA synthesis and cell division. Stored in g per 100 g; multiply by 1,000,000 for µg."
+folsum_e,Total folates (vitamin B9) - standard deviation,Variability (±) of folsum across samples; same stored unit as folsum.
+ergcal,Ergocalciferol (vitamin D2),"Form of vitamin D from fungi and plants. Stored in g per 100 g; multiply by 1,000,000 for µg."
+ergcal_e,Ergocalciferol (vitamin D2) - standard deviation,Variability (±) of ergcal across samples; same stored unit as ergcal.
+chocal,Cholecalciferol (vitamin D3),"Form of vitamin D from animal foods and skin synthesis. Stored in g per 100 g; multiply by 1,000,000,000 for ng."
+chocal_e,Cholecalciferol (vitamin D3) - standard deviation,Variability (±) of chocal across samples; same stored unit as chocal.
+doh25,25-Hydroxyvitamin D3,"Hydroxylated, more potent metabolite of vitamin D3. Stored in g per 100 g; multiply by 1,000,000,000 for ng."
+doh25_e,25-Hydroxyvitamin D3 - standard deviation,Variability (±) of doh25 across samples; same stored unit as doh25.
+tocpha,α-Tocopherol,"Individual tocopherol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+tocpha_e,α-Tocopherol - standard deviation,Variability (±) of tocpha across samples; same stored unit as tocpha.
+tocphb,β-Tocopherol,"Individual tocopherol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+tocphb_e,β-Tocopherol - standard deviation,Variability (±) of tocphb across samples; same stored unit as tocphb.
+tocphg,γ-Tocopherol,"Individual tocopherol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+tocphg_e,γ-Tocopherol - standard deviation,Variability (±) of tocphg across samples; same stored unit as tocphg.
+tocphd,δ-Tocopherol,"Individual tocopherol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+tocphd_e,δ-Tocopherol - standard deviation,Variability (±) of tocphd across samples; same stored unit as tocphd.
+toctra,α-Tocotrienol,"Individual tocotrienol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+toctra_e,α-Tocotrienol - standard deviation,Variability (±) of toctra across samples; same stored unit as toctra.
+toctrb,β-Tocotrienol,"Individual tocotrienol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+toctrb_e,β-Tocotrienol - standard deviation,Variability (±) of toctrb across samples; same stored unit as toctrb.
+toctrg,γ-Tocotrienol,"Individual tocotrienol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+toctrg_e,γ-Tocotrienol - standard deviation,Variability (±) of toctrg across samples; same stored unit as toctrg.
+toctrd,δ-Tocotrienol,"Individual tocotrienol form of vitamin E. Stored in g per 100 g; multiply by 1,000,000 for µg."
+toctrd_e,δ-Tocotrienol - standard deviation,Variability (±) of toctrd across samples; same stored unit as toctrd.
+vitk1,Phylloquinone (vitamin K1),"Plant form of vitamin K, important for blood clotting. Stored in g per 100 g; multiply by 1,000,000 for µg."
+vitk1_e,Phylloquinone (vitamin K1) - standard deviation,Variability (±) of vitk1 across samples; same stored unit as vitk1.
+vitk2,Menaquinones (vitamin K2),"Bacterial and animal forms of vitamin K. Stored in g per 100 g; multiply by 1,000,000 for µg."
+vitk2_e,Menaquinones (vitamin K2) - standard deviation,Variability (±) of vitk2 across samples; same stored unit as vitk2.
+lutn,Lutein,"Xanthophyll carotenoid concentrated in the retina. Stored in g per 100 g; multiply by 1,000,000 for µg."
+lutn_e,Lutein - standard deviation,Variability (±) of lutn across samples; same stored unit as lutn.
+zea,Zeaxanthin,"Xanthophyll carotenoid concentrated in the retina. Stored in g per 100 g; multiply by 1,000,000 for µg."
+zea_e,Zeaxanthin - standard deviation,Variability (±) of zea across samples; same stored unit as zea.
+lycpn,Lycopene,"Red carotene without vitamin A activity. Stored in g per 100 g; multiply by 1,000,000 for µg."
+lycpn_e,Lycopene - standard deviation,Variability (±) of lycpn across samples; same stored unit as lycpn.
+crypxb,β-Cryptoxanthin,"Xanthophyll with provitamin A activity. Stored in g per 100 g; multiply by 1,000,000 for µg."
+crypxb_e,β-Cryptoxanthin - standard deviation,Variability (±) of crypxb across samples; same stored unit as crypxb.
+cartg,γ-Carotene,"Provitamin A carotene. Stored in g per 100 g; multiply by 1,000,000 for µg."
+cartg_e,γ-Carotene - standard deviation,Variability (±) of cartg across samples; same stored unit as cartg.
+carta,α-Carotene,"Provitamin A carotene. Stored in g per 100 g; multiply by 1,000,000 for µg."
+carta_e,α-Carotene - standard deviation,Variability (±) of carta across samples; same stored unit as carta.
+cartb,β-Carotene,"Main provitamin A carotene. Stored in g per 100 g; multiply by 1,000,000 for µg."
+cartb_e,β-Carotene - standard deviation,Variability (±) of cartb across samples; same stored unit as cartb.
+al,Aluminium (Al),"Non-essential metal; a contaminant at high intake. Stored in g per 100 g; multiply by 1,000,000 for µg."
+al_e,Aluminium (Al) - standard deviation,Variability (±) of al across samples; same stored unit as al.
+as,Arsenic (As),"Toxic element. Stored in g per 100 g; multiply by 1,000,000 for µg."
+as_e,Arsenic (As) - standard deviation,Variability (±) of as across samples; same stored unit as as.
+cd,Cadmium (Cd),"Toxic heavy metal. Stored in g per 100 g; multiply by 1,000,000 for µg."
+cd_e,Cadmium (Cd) - standard deviation,Variability (±) of cd across samples; same stored unit as cd.
+ca,Calcium (Ca),"Bones, teeth, nerve and muscle function. Stored in g per 100 g; multiply by 1,000 for mg."
+ca_e,Calcium (Ca) - standard deviation,Variability (±) of ca across samples; same stored unit as ca.
+cr,Chromium (Cr),"Trace element linked to glucose metabolism. Stored in g per 100 g; multiply by 1,000,000 for µg."
+cr_e,Chromium (Cr) - standard deviation,Variability (±) of cr across samples; same stored unit as cr.
+co,Cobalt (Co),"Trace element; part of vitamin B12. Stored in g per 100 g; multiply by 1,000,000 for µg."
+co_e,Cobalt (Co) - standard deviation,Variability (±) of co across samples; same stored unit as co.
+cu,Copper (Cu),"Enzyme cofactor; iron metabolism. Stored in g per 100 g; multiply by 1,000,000 for µg."
+cu_e,Copper (Cu) - standard deviation,Variability (±) of cu across samples; same stored unit as cu.
+fe,Iron (Fe),"Haemoglobin and oxygen transport. Stored in g per 100 g; multiply by 1,000 for mg."
+fe_e,Iron (Fe) - standard deviation,Variability (±) of fe across samples; same stored unit as fe.
+pb,Lead (Pb),"Toxic heavy metal. Stored in g per 100 g; multiply by 1,000,000 for µg."
+pb_e,Lead (Pb) - standard deviation,Variability (±) of pb across samples; same stored unit as pb.
+li,Lithium (Li),"Trace element with no established requirement. Stored in g per 100 g; multiply by 1,000,000 for µg."
+li_e,Lithium (Li) - standard deviation,Variability (±) of li across samples; same stored unit as li.
+mg,Magnesium (Mg),"Cofactor for many enzymes; bone health. Stored in g per 100 g; multiply by 1,000 for mg."
+mg_e,Magnesium (Mg) - standard deviation,Variability (±) of mg across samples; same stored unit as mg.
+mn,Manganese (Mn),"Enzyme cofactor. Stored in g per 100 g; multiply by 1,000,000 for µg."
+mn_e,Manganese (Mn) - standard deviation,Variability (±) of mn across samples; same stored unit as mn.
+hg,Mercury (Hg),"Toxic heavy metal. Stored in g per 100 g; multiply by 1,000,000,000 for ng."
+hg_e,Mercury (Hg) - standard deviation,Variability (±) of hg across samples; same stored unit as hg.
+mo,Molybdenum (Mo),"Enzyme cofactor. Stored in g per 100 g; multiply by 1,000,000 for µg."
+mo_e,Molybdenum (Mo) - standard deviation,Variability (±) of mo across samples; same stored unit as mo.
+ni,Nickel (Ni),"Trace element; essentiality in humans not established. Stored in g per 100 g; multiply by 1,000,000 for µg."
+ni_e,Nickel (Ni) - standard deviation,Variability (±) of ni across samples; same stored unit as ni.
+p,Phosphorus (P),"Bones and energy metabolism. Stored in g per 100 g; multiply by 1,000 for mg."
+p_e,Phosphorus (P) - standard deviation,Variability (±) of p across samples; same stored unit as p.
+k,Potassium (K),"Main intracellular electrolyte. Stored in g per 100 g; multiply by 1,000 for mg."
+k_e,Potassium (K) - standard deviation,Variability (±) of k across samples; same stored unit as k.
+se,Selenium (Se),"Antioxidant enzymes and thyroid function. Stored in g per 100 g; multiply by 1,000,000 for µg."
+se_e,Selenium (Se) - standard deviation,Variability (±) of se across samples; same stored unit as se.
+na,Sodium (Na),"Main extracellular electrolyte. Stored in g per 100 g; multiply by 1,000 for mg."
+na_e,Sodium (Na) - standard deviation,Variability (±) of na across samples; same stored unit as na.
+zn,Zinc (Zn),"Immunity, growth and enzyme function. Stored in g per 100 g; multiply by 1,000,000 for µg."
+zn_e,Zinc (Zn) - standard deviation,Variability (±) of zn across samples; same stored unit as zn.
+frus,Fructose,Monosaccharide (fruit sugar). Stored in g per 100 g.
+frus_e,Fructose - standard deviation,Variability (±) of frus across samples; same stored unit as frus.
+glus,Glucose,"Monosaccharide. Stored in g per 100 g; multiply by 1,000 for mg."
+glus_e,Glucose - standard deviation,Variability (±) of glus across samples; same stored unit as glus.
+sucs,Sucrose,Disaccharide of glucose and fructose (table sugar). Stored in g per 100 g.
+sucs_e,Sucrose - standard deviation,Variability (±) of sucs across samples; same stored unit as sucs.
+mals,Maltose,"Disaccharide of two glucose units. Stored in g per 100 g; multiply by 1,000 for mg."
+mals_e,Maltose - standard deviation,Variability (±) of mals across samples; same stored unit as mals.
+lactose,Lactose,Milk sugar (glucose and galactose). Stored in g per 100 g.
+lactose_e,Lactose - standard deviation,Variability (±) of lactose across samples; same stored unit as lactose.
+f4d0,Butyric acid (C4:0),"Saturated fatty acid with 4 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f4d0_e,Butyric acid (C4:0) - standard deviation,Variability (±) of f4d0 across samples; same stored unit as f4d0.
+f6d0,Caproic acid (C6:0),"Saturated fatty acid with 6 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f6d0_e,Caproic acid (C6:0) - standard deviation,Variability (±) of f6d0 across samples; same stored unit as f6d0.
+f8d0,Caprylic acid (C8:0),Saturated fatty acid with 8 carbons and 0 double bonds. Stored in g per 100 g.
+f8d0_e,Caprylic acid (C8:0) - standard deviation,Variability (±) of f8d0 across samples; same stored unit as f8d0.
+f10d0,Capric acid (C10:0),"Saturated fatty acid with 10 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f10d0_e,Capric acid (C10:0) - standard deviation,Variability (±) of f10d0 across samples; same stored unit as f10d0.
+f12d0,Lauric acid (C12:0),"Saturated fatty acid with 12 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f12d0_e,Lauric acid (C12:0) - standard deviation,Variability (±) of f12d0 across samples; same stored unit as f12d0.
+f14d0,Myristic acid (C14:0),"Saturated fatty acid with 14 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f14d0_e,Myristic acid (C14:0) - standard deviation,Variability (±) of f14d0 across samples; same stored unit as f14d0.
+f16d0,Palmitic acid (C16:0),"Saturated fatty acid with 16 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f16d0_e,Palmitic acid (C16:0) - standard deviation,Variability (±) of f16d0 across samples; same stored unit as f16d0.
+f18d0,Stearic acid (C18:0),"Saturated fatty acid with 18 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f18d0_e,Stearic acid (C18:0) - standard deviation,Variability (±) of f18d0 across samples; same stored unit as f18d0.
+f20d0,Arachidic acid (C20:0),"Saturated fatty acid with 20 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f20d0_e,Arachidic acid (C20:0) - standard deviation,Variability (±) of f20d0 across samples; same stored unit as f20d0.
+f22d0,Behenic acid (C22:0),"Saturated fatty acid with 22 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f22d0_e,Behenic acid (C22:0) - standard deviation,Variability (±) of f22d0 across samples; same stored unit as f22d0.
+f24d0,Lignoceric acid (C24:0),"Saturated fatty acid with 24 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f24d0_e,Lignoceric acid (C24:0) - standard deviation,Variability (±) of f24d0 across samples; same stored unit as f24d0.
+f14d1cn5,Myristoleic acid (C14:1),"Monounsaturated fatty acid with 14 carbons and 1 double bond (cis, omega-5). Stored in g per 100 g; multiply by 1,000 for mg."
+f14d1cn5_e,Myristoleic acid (C14:1) - standard deviation,Variability (±) of f14d1cn5 across samples; same stored unit as f14d1cn5.
+f16d1cn7,Palmitoleic acid (C16:1),"Monounsaturated fatty acid with 16 carbons and 1 double bond (cis, omega-7). Stored in g per 100 g; multiply by 1,000 for mg."
+f16d1cn7_e,Palmitoleic acid (C16:1) - standard deviation,Variability (±) of f16d1cn7 across samples; same stored unit as f16d1cn7.
+f18d1cn9,Oleic acid (C18:1n9),"Monounsaturated fatty acid with 18 carbons and 1 double bond (cis, omega-9). Stored in g per 100 g."
+f18d1cn9_e,Oleic acid (C18:1n9) - standard deviation,Variability (±) of f18d1cn9 across samples; same stored unit as f18d1cn9.
+f18d1tn9,Elaidic acid (C18:1n9t),"Monounsaturated fatty acid with 18 carbons and 1 double bond (trans, omega-9). Stored in g per 100 g."
+f18d1tn9_e,Elaidic acid (C18:1n9t) - standard deviation,Variability (±) of f18d1tn9 across samples; same stored unit as f18d1tn9.
+f20d1cn9,Eicosenoic acid (C20:1n9),"Monounsaturated fatty acid with 20 carbons and 1 double bond (cis, omega-9). Stored in g per 100 g; multiply by 1,000 for mg."
+f20d1cn9_e,Eicosenoic acid (C20:1n9) - standard deviation,Variability (±) of f20d1cn9 across samples; same stored unit as f20d1cn9.
+f22d1cn9,Erucic acid (C22:1n9),"Monounsaturated fatty acid with 22 carbons and 1 double bond (cis, omega-9). Stored in g per 100 g."
+f22d1cn9_e,Erucic acid (C22:1n9) - standard deviation,Variability (±) of f22d1cn9 across samples; same stored unit as f22d1cn9.
+f24d1cn9,Nervonic acid (C24:1n9),"Monounsaturated fatty acid with 24 carbons and 1 double bond (cis, omega-9). Stored in g per 100 g; multiply by 1,000 for mg."
+f24d1cn9_e,Nervonic acid (C24:1n9) - standard deviation,Variability (±) of f24d1cn9 across samples; same stored unit as f24d1cn9.
+f18d2cn6,Linoleic acid (C18:2n6),"Polyunsaturated fatty acid with 18 carbons and 2 double bonds (cis, omega-6). Stored in g per 100 g."
+f18d2cn6_e,Linoleic acid (C18:2n6) - standard deviation,Variability (±) of f18d2cn6 across samples; same stored unit as f18d2cn6.
+f20d2n6,Eicosadienoic acid (C20:2),"Polyunsaturated fatty acid with 20 carbons and 2 double bonds (omega-6). Stored in g per 100 g; multiply by 1,000 for mg."
+f20d2n6_e,Eicosadienoic acid (C20:2) - standard deviation,Variability (±) of f20d2n6 across samples; same stored unit as f20d2n6.
+f18d3n3,α-Linolenic acid (C18:3n3),"Polyunsaturated fatty acid with 18 carbons and 3 double bonds (omega-3). Stored in g per 100 g; multiply by 1,000 for mg."
+f18d3n3_e,α-Linolenic acid (C18:3n3) - standard deviation,Variability (±) of f18d3n3 across samples; same stored unit as f18d3n3.
+f20d4n6,Arachidonic acid (C20:4n6),"Polyunsaturated fatty acid with 20 carbons and 4 double bonds (omega-6). Stored in g per 100 g; multiply by 1,000 for mg."
+f20d4n6_e,Arachidonic acid (C20:4n6) - standard deviation,Variability (±) of f20d4n6 across samples; same stored unit as f20d4n6.
+f11d0,Undecanoic acid (C11:0),"Saturated fatty acid with 11 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000,000 for µg."
+f11d0_e,Undecanoic acid (C11:0) - standard deviation,Variability (±) of f11d0 across samples; same stored unit as f11d0.
+f15d0,Pentadecanoic acid (C15:0),"Saturated fatty acid with 15 carbons and 0 double bonds. Stored in g per 100 g; multiply by 1,000 for mg."
+f15d0_e,Pentadecanoic acid (C15:0) - standard deviation,Variability (±) of f15d0 across samples; same stored unit as f15d0.
+f20d3n6,Eicosatrienoic acid (C20:3n6),"Polyunsaturated fatty acid with 20 carbons and 3 double bonds (omega-6). Stored in g per 100 g; multiply by 1,000 for mg."
+f20d3n6_e,Eicosatrienoic acid (C20:3n6) - standard deviation,Variability (±) of f20d3n6 across samples; same stored unit as f20d3n6.
+f20d5n3,Eicosapentaenoic acid (C20:5n3),"Polyunsaturated fatty acid with 20 carbons and 5 double bonds (omega-3). Stored in g per 100 g; multiply by 1,000 for mg."
+f20d5n3_e,Eicosapentaenoic acid (C20:5n3) - standard deviation,Variability (±) of f20d5n3 across samples; same stored unit as f20d5n3.
+f22d6n3,Docosahexaenoic acid (C22:6n3),"Polyunsaturated fatty acid with 22 carbons and 6 double bonds (omega-3). Stored in g per 100 g; multiply by 1,000 for mg."
+f22d6n3_e,Docosahexaenoic acid (C22:6n3) - standard deviation,Variability (±) of f22d6n3 across samples; same stored unit as f22d6n3.
+f22d2n6,Docosadienoic acid (C22:2),"Polyunsaturated fatty acid with 22 carbons and 2 double bonds (omega-6). Stored in g per 100 g; multiply by 1,000 for mg."
+f22d2n6_e,Docosadienoic acid (C22:2) - standard deviation,Variability (±) of f22d2n6 across samples; same stored unit as f22d2n6.
+f22d5n3,Docosapentaenoic acid (C22:5n3),"Polyunsaturated fatty acid with 22 carbons and 5 double bonds (omega-3). Stored in g per 100 g; multiply by 1,000 for mg."
+f22d5n3_e,Docosapentaenoic acid (C22:5n3) - standard deviation,Variability (±) of f22d5n3 across samples; same stored unit as f22d5n3.
+his,Histidine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+his_e,Histidine - standard deviation,Variability (±) of his across samples; same stored unit as his.
+ile,Isoleucine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+ile_e,Isoleucine - standard deviation,Variability (±) of ile across samples; same stored unit as ile.
+leu,Leucine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+leu_e,Leucine - standard deviation,Variability (±) of leu across samples; same stored unit as leu.
+lys,Lysine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+lys_e,Lysine - standard deviation,Variability (±) of lys across samples; same stored unit as lys.
+met,Methionine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+met_e,Methionine - standard deviation,Variability (±) of met across samples; same stored unit as met.
+cys,Cysteine,"Conditionally essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+cys_e,Cysteine - standard deviation,Variability (±) of cys across samples; same stored unit as cys.
+phe,Phenylalanine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+phe_e,Phenylalanine - standard deviation,Variability (±) of phe across samples; same stored unit as phe.
+thr,Threonine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+thr_e,Threonine - standard deviation,Variability (±) of thr across samples; same stored unit as thr.
+trp,Tryptophan,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+trp_e,Tryptophan - standard deviation,Variability (±) of trp across samples; same stored unit as trp.
+val,Valine,"Essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+val_e,Valine - standard deviation,Variability (±) of val across samples; same stored unit as val.
+ala,Alanine,"Non-essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+ala_e,Alanine - standard deviation,Variability (±) of ala across samples; same stored unit as ala.
+arg,Arginine,"Conditionally essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+arg_e,Arginine - standard deviation,Variability (±) of arg across samples; same stored unit as arg.
+asp,Aspartic acid,"Non-essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+asp_e,Aspartic acid - standard deviation,Variability (±) of asp across samples; same stored unit as asp.
+glu,Glutamic acid,"Non-essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+glu_e,Glutamic acid - standard deviation,Variability (±) of glu across samples; same stored unit as glu.
+gly,Glycine,"Conditionally essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+gly_e,Glycine - standard deviation,Variability (±) of gly across samples; same stored unit as gly.
+pro,Proline,"Conditionally essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+pro_e,Proline - standard deviation,Variability (±) of pro across samples; same stored unit as pro.
+ser,Serine,"Non-essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+ser_e,Serine - standard deviation,Variability (±) of ser across samples; same stored unit as ser.
+tyr,Tyrosine,"Conditionally essential amino acid. Stored in g per 100 g; multiply by 1,000 for mg."
+tyr_e,Tyrosine - standard deviation,Variability (±) of tyr across samples; same stored unit as tyr.
+oxalt,Total oxalate,"oxals + oxali; oxalate binds calcium. Stored in g per 100 g; multiply by 1,000 for mg."
+oxalt_e,Total oxalate - standard deviation,Variability (±) of oxalt across samples; same stored unit as oxalt.
+oxals,Soluble oxalate,"Water-soluble fraction of oxalate, more readily absorbed. Stored in g per 100 g; multiply by 1,000 for mg."
+oxals_e,Soluble oxalate - standard deviation,Variability (±) of oxals across samples; same stored unit as oxals.
+oxali,Insoluble oxalate,"Oxalate bound mainly to calcium or magnesium. Stored in g per 100 g; multiply by 1,000 for mg."
+oxali_e,Insoluble oxalate - standard deviation,Variability (±) of oxali across samples; same stored unit as oxali.
+caconac,cis-Aconitic acid,"Individual organic acid; contributes to flavour and acidity. Stored in g per 100 g; multiply by 1,000 for mg."
+caconac_e,cis-Aconitic acid - standard deviation,Variability (±) of caconac across samples; same stored unit as caconac.
+citac,Citric acid,"Individual organic acid; contributes to flavour and acidity. Stored in g per 100 g; multiply by 1,000 for mg."
+citac_e,Citric acid - standard deviation,Variability (±) of citac across samples; same stored unit as citac.
+fumac,Fumaric acid,"Individual organic acid; contributes to flavour and acidity. Stored in g per 100 g; multiply by 1,000 for mg."
+fumac_e,Fumaric acid - standard deviation,Variability (±) of fumac across samples; same stored unit as fumac.
+malac,Malic acid,"Individual organic acid; contributes to flavour and acidity. Stored in g per 100 g; multiply by 1,000 for mg."
+malac_e,Malic acid - standard deviation,Variability (±) of malac across samples; same stored unit as malac.
+quinac,Quinic acid,"Individual organic acid; contributes to flavour and acidity. Stored in g per 100 g; multiply by 1,000 for mg."
+quinac_e,Quinic acid - standard deviation,Variability (±) of quinac across samples; same stored unit as quinac.
+sucac,Succinic acid,"Individual organic acid; contributes to flavour and acidity. Stored in g per 100 g; multiply by 1,000 for mg."
+sucac_e,Succinic acid - standard deviation,Variability (±) of sucac across samples; same stored unit as sucac.
+tarac,Tartaric acid,"Individual organic acid; contributes to flavour and acidity. Stored in g per 100 g; multiply by 1,000 for mg."
+tarac_e,Tartaric acid - standard deviation,Variability (±) of tarac across samples; same stored unit as tarac.
+dhbenzac34,"3,4-Dihydroxy Benzoic acid","Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+dhbenzac34_e,"3,4-Dihydroxy Benzoic acid - standard deviation",Variability (±) of dhbenzac34 across samples; same stored unit as dhbenzac34.
+hbenzal3,3-Hydroxy Benzaldehyde,"Phenolic aldehyde. Stored in g per 100 g; multiply by 1,000,000 for µg."
+hbenzal3_e,3-Hydroxy Benzaldehyde - standard deviation,Variability (±) of hbenzal3 across samples; same stored unit as hbenzal3.
+pcathac,Protocatechuic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+pcathac_e,Protocatechuic acid - standard deviation,Variability (±) of pcathac across samples; same stored unit as pcathac.
+vanlac,Vanillic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+vanlac_e,Vanillic acid - standard deviation,Variability (±) of vanlac across samples; same stored unit as vanlac.
+gallac,Gallic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000 for mg."
+gallac_e,Gallic acid - standard deviation,Variability (±) of gallac across samples; same stored unit as gallac.
+cinmac,Cinnamic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+cinmac_e,Cinnamic acid - standard deviation,Variability (±) of cinmac across samples; same stored unit as cinmac.
+coumaco,o-Coumaric acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+coumaco_e,o-Coumaric acid - standard deviation,Variability (±) of coumaco across samples; same stored unit as coumaco.
+coumacp,p-Coumaric acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+coumacp_e,p-Coumaric acid - standard deviation,Variability (±) of coumacp across samples; same stored unit as coumacp.
+caffac,Caffeic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+caffac_e,Caffeic acid - standard deviation,Variability (±) of caffac across samples; same stored unit as caffac.
+chlrac,Chlorogenic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000 for mg."
+chlrac_e,Chlorogenic acid - standard deviation,Variability (±) of chlrac across samples; same stored unit as chlrac.
+ferac,Ferulic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000,000 for µg."
+ferac_e,Ferulic acid - standard deviation,Variability (±) of ferac across samples; same stored unit as ferac.
+apigen,Apigenin,"Polyphenol of the flavone class. Stored in g per 100 g; multiply by 1,000 for mg."
+apigen_e,Apigenin - standard deviation,Variability (±) of apigen across samples; same stored unit as apigen.
+apigen6cgls,Apigenin-6-C-glucoside,"Polyphenol of the flavone class. Stored in g per 100 g; multiply by 1,000,000 for µg."
+apigen6cgls_e,Apigenin-6-C-glucoside - standard deviation,Variability (±) of apigen6cgls across samples; same stored unit as apigen6cgls.
+apigen7onshps,Apigenin-7-O-neohesperidoside,"Polyphenol of the flavone class. Stored in g per 100 g; multiply by 1,000 for mg."
+apigen7onshps_e,Apigenin-7-O-neohesperidoside - standard deviation,Variability (±) of apigen7onshps across samples; same stored unit as apigen7onshps.
+luteol,Luteolin,"Polyphenol of the flavone class. Stored in g per 100 g; multiply by 1,000,000 for µg."
+luteol_e,Luteolin - standard deviation,Variability (±) of luteol across samples; same stored unit as luteol.
+kaemf,Kaempferol,"Polyphenol of the flavonol class. Stored in g per 100 g; multiply by 1,000 for mg."
+kaemf_e,Kaempferol - standard deviation,Variability (±) of kaemf across samples; same stored unit as kaemf.
+querce,Quercetin,"Polyphenol of the flavonol class. Stored in g per 100 g; multiply by 1,000 for mg."
+querce_e,Quercetin - standard deviation,Variability (±) of querce across samples; same stored unit as querce.
+querce3bdgls,Quercetin-3-β-D-glucoside,"Polyphenol of the flavonol class. Stored in g per 100 g; multiply by 1,000 for mg."
+querce3bdgls_e,Quercetin-3-β-D-glucoside - standard deviation,Variability (±) of querce3bdgls across samples; same stored unit as querce3bdgls.
+querce3ortns,Quercetin-3-O-rutinoside,"Polyphenol of the flavonol class. Stored in g per 100 g; multiply by 1,000 for mg."
+querce3ortns_e,Quercetin-3-O-rutinoside - standard deviation,Variability (±) of querce3ortns across samples; same stored unit as querce3ortns.
+querce3bgls,Quercetin-3-β-galactoside,"Polyphenol of the flavonol class. Stored in g per 100 g; multiply by 1,000 for mg."
+querce3bgls_e,Quercetin-3-β-galactoside - standard deviation,Variability (±) of querce3bgls across samples; same stored unit as querce3bgls.
+isormt,Isorhamnetin,"Polyphenol of the flavonol class. Stored in g per 100 g; multiply by 1,000 for mg."
+isormt_e,Isorhamnetin - standard deviation,Variability (±) of isormt across samples; same stored unit as isormt.
+myrct,Myricetin,"Polyphenol of the flavonol class. Stored in g per 100 g; multiply by 1,000 for mg."
+myrct_e,Myricetin - standard deviation,Variability (±) of myrct across samples; same stored unit as myrct.
+rsvrtol,Resveratrol,"Polyphenol of the stilbene class. Stored in g per 100 g; multiply by 1,000,000 for µg."
+rsvrtol_e,Resveratrol - standard deviation,Variability (±) of rsvrtol across samples; same stored unit as rsvrtol.
+hespt,Hesperetin,"Polyphenol of the flavanone class. Stored in g per 100 g; multiply by 1,000 for mg."
+hespt_e,Hesperetin - standard deviation,Variability (±) of hespt across samples; same stored unit as hespt.
+narng,Naringenin,"Polyphenol of the flavanone class. Stored in g per 100 g; multiply by 1,000 for mg."
+narng_e,Naringenin - standard deviation,Variability (±) of narng across samples; same stored unit as narng.
+hespd,Hesperidin,"Polyphenol of the flavanone class. Stored in g per 100 g; multiply by 1,000 for mg."
+hespd_e,Hesperidin - standard deviation,Variability (±) of hespd across samples; same stored unit as hespd.
+daidzn,Daidzein,"Polyphenol of the isoflavone class. Stored in g per 100 g; multiply by 1,000 for mg."
+daidzn_e,Daidzein - standard deviation,Variability (±) of daidzn across samples; same stored unit as daidzn.
+gnstein,Genistein,"Polyphenol of the isoflavone class. Stored in g per 100 g; multiply by 1,000 for mg."
+gnstein_e,Genistein - standard deviation,Variability (±) of gnstein across samples; same stored unit as gnstein.
+epicatec,(-)-Epicatechin,"Polyphenol of the flavan-3-ol (catechin) class. Stored in g per 100 g; multiply by 1,000 for mg."
+epicatec_e,(-)-Epicatechin - standard deviation,Variability (±) of epicatec across samples; same stored unit as epicatec.
+epicategc,(-)-Epigallocatechin,"Polyphenol of the flavan-3-ol (catechin) class. Stored in g per 100 g; multiply by 1,000,000 for µg."
+epicategc_e,(-)-Epigallocatechin - standard deviation,Variability (±) of epicategc across samples; same stored unit as epicategc.
+epicatgc3gal,(-)-Epigallocatechin 3-gallate,"Polyphenol of the flavan-3-ol (catechin) class. Stored in g per 100 g; multiply by 1,000,000 for µg."
+epicatgc3gal_e,(-)-Epigallocatechin 3-gallate - standard deviation,Variability (±) of epicatgc3gal across samples; same stored unit as epicatgc3gal.
+catec,(+)-Catechin,"Polyphenol of the flavan-3-ol (catechin) class. Stored in g per 100 g; multiply by 1,000 for mg."
+catec_e,(+)-Catechin - standard deviation,Variability (±) of catec across samples; same stored unit as catec.
+galcatecgal,(-)-Gallocatechin gallate,"Polyphenol of the flavan-3-ol (catechin) class. Stored in g per 100 g; multiply by 1,000,000 for µg."
+galcatecgal_e,(-)-Gallocatechin gallate - standard deviation,Variability (±) of galcatecgal across samples; same stored unit as galcatecgal.
+galcatec,(-)-Gallocatechin,"Polyphenol of the flavan-3-ol (catechin) class. Stored in g per 100 g; multiply by 1,000,000 for µg."
+galcatec_e,(-)-Gallocatechin - standard deviation,Variability (±) of galcatec across samples; same stored unit as galcatec.
+syrgac,Syringic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000 for mg."
+syrgac_e,Syringic acid - standard deviation,Variability (±) of syrgac across samples; same stored unit as syrgac.
+sinpac,Sinapinic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000 for mg."
+sinpac_e,Sinapinic acid - standard deviation,Variability (±) of sinpac across samples; same stored unit as sinpac.
+ellgac,Ellagic acid,"Individual phenolic compound (phenolic acid or related). Stored in g per 100 g; multiply by 1,000 for mg."
+ellgac_e,Ellagic acid - standard deviation,Variability (±) of ellgac across samples; same stored unit as ellgac.
+rafs,Raffinose,"Three-sugar oligosaccharide; can cause flatulence. Stored in g per 100 g; multiply by 1,000 for mg."
+rafs_e,Raffinose - standard deviation,Variability (±) of rafs across samples; same stored unit as rafs.
+stas,Stachyose,"Four-sugar oligosaccharide of the raffinose family. Stored in g per 100 g; multiply by 1,000 for mg."
+stas_e,Stachyose - standard deviation,Variability (±) of stas across samples; same stored unit as stas.
+vers,Verbascose,"Five-sugar oligosaccharide of the raffinose family. Stored in g per 100 g; multiply by 1,000 for mg."
+vers_e,Verbascose - standard deviation,Variability (±) of vers across samples; same stored unit as vers.
+ajgs,Ajugose,"Six-sugar oligosaccharide of the raffinose family. Stored in g per 100 g; multiply by 1,000 for mg."
+ajgs_e,Ajugose - standard deviation,Variability (±) of ajgs across samples; same stored unit as ajgs.
+camt,Campesterol,"Plant sterol. Stored in g per 100 g; multiply by 1,000 for mg."
+camt_e,Campesterol - standard deviation,Variability (±) of camt across samples; same stored unit as camt.
+stgstr,Stigmasterol,"Plant sterol. Stored in g per 100 g; multiply by 1,000 for mg."
+stgstr_e,Stigmasterol - standard deviation,Variability (±) of stgstr across samples; same stored unit as stgstr.
+stostrb,β-Sitosterol,"The most common plant sterol. Stored in g per 100 g; multiply by 1,000 for mg."
+stostrb_e,β-Sitosterol - standard deviation,Variability (±) of stostrb across samples; same stored unit as stostrb.
+carot,Total carotenes,"lycpn + cartg + carta + cartb. Stored in g per 100 g; multiply by 1,000,000 for µg."
+carot_e,Total carotenes - standard deviation,Variability (±) of carot across samples; same stored unit as carot.
+xantp,Total xanthophylls,"Oxygen-containing carotenoids: lutn + zea + crypxb. Stored in g per 100 g; multiply by 1,000,000 for µg."
+xantp_e,Total xanthophylls - standard deviation,Variability (±) of xantp across samples; same stored unit as xantp.
+cartbeq,Beta-carotene equivalents,"Provitamin A carotenoids; values here match a plain sum of cartb + carta + cartg + crypxb. Stored in g per 100 g; multiply by 1,000,000 for µg."
+cartbeq_e,Beta-carotene equivalents - standard deviation,Variability (±) of cartbeq across samples; same stored unit as cartbeq.
